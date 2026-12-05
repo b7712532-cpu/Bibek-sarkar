@@ -42,7 +42,7 @@ if not BOT_TOKEN or BOT_TOKEN == "your_bot_token_here":
     print("ERROR: BOT_TOKEN is not set. Set it as an environment variable or in config.env.")
     sys.exit(1)
 
-_admin_chat_id_raw: str = os.environ.get("ADMIN_CHAT_ID", "") or ""
+_admin_chat_id_raw: str = os.environ.get("ADMIN_CHAT_ID", "@YOUR_SELLER_9") or ""
 if _admin_chat_id_raw == "your_telegram_chat_id":
     print("ERROR: ADMIN_CHAT_ID is not set.")
     sys.exit(1)
@@ -63,7 +63,7 @@ UPI_ID: str = os.environ.get("UPI_ID", "")
 
 CURRENCY_SYMBOL: str = os.environ.get("CURRENCY_SYMBOL", "₹")
 BOT_NAME: str = os.environ.get("BOT_NAME", "VIp Seller Bot")
-SUPPORT_USERNAME: str = os.environ.get("SUPPORT_USERNAME", "")
+SUPPORT_USERNAME: str = os.environ.get("SUPPORT_USERNAME", "@YOUR_SELLER_9")
 
 # --- Auto payment verification (BharatPe merchant API) ---
 # Leave the three BHARATPE_* values empty to run in manual-approval-only mode.
