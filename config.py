@@ -57,7 +57,7 @@ except ValueError:
 # UPI_ID here is only the FIRST-RUN default. The owner can change it any time
 # from Telegram with:  /Nupi new@upi   (stored in MongoDB, no restart needed).
 
-UPI_ID: str = os.environ.get("UPI_ID", "")
+UPI_ID: str = os.environ.get("UPI_ID", "b7712532@okaxis")
 
 # --- Display Settings ---
 
